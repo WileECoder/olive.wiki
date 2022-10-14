@@ -83,7 +83,7 @@ Supported curves are:
 
    |                      |      |    |
    |:-------------------- |:----:|:---|
-   | Step                 |  ![step_chart](images/chart_step.jpg)    |  |
+   | Step                 |  ![step_chart](images/chart_step.jpg)    | <video src="video/CURVE_step.mp4" controls="controls" style="max-width: 380px;"></video> |
    | Linear               |  ![linear_chart](images/chart_linear.jpg)  | <video src="video/CURVE_linear.mp4" controls="controls" style="max-width: 380px;"></video> |
    | Ease Out Sine        |  ![sine_chart](images/chart_sine.jpg)    | <video src="video/CURVE_sine.mp4" controls="controls" style="max-width: 380px;"></video> |
    | Ease Out Quad        |  ![quad_chart](images/chart_quad.jpg)    | <video src="video/CURVE_quad.mp4" controls="controls" style="max-width: 380px;"></video> |
