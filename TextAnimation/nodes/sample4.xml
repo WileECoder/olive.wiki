@@ -1,0 +1,1540 @@
+<?xml version="1.0"?>
+<olive>
+    <version>220403</version>
+    <nodes>
+        <uuid>{884a9952-dfb7-4461-9455-27cfb59bfebb}</uuid>
+        <nodes>
+            <node id="org.olivevideoeditor.Olive.clip">
+                <ptr>140298060201840</ptr>
+                <label>Empty</label>
+                <color>-1</color>
+                <input id="buffer_in">
+                    <primary>
+                        <standard>
+                            <track></track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="enabled_in">
+                    <primary>
+                        <standard>
+                            <track>true</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="length_in">
+                    <primary>
+                        <standard>
+                            <track>5/1</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="media_in_in">
+                    <primary>
+                        <standard>
+                            <track>0/1</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="speed_in">
+                    <primary>
+                        <standard>
+                            <track>1</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="reverse_in">
+                    <primary>
+                        <standard>
+                            <track>false</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="maintain_audio_pitch_in">
+                    <primary>
+                        <standard>
+                            <track>false</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="autocache_in">
+                    <primary>
+                        <standard>
+                            <track>false</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="loop_in">
+                    <primary>
+                        <standard>
+                            <track>0</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <links/>
+                <connections>
+                    <connection input="buffer_in" element="-1">
+                        <output>140298060210896</output>
+                    </connection>
+                </connections>
+                <hints/>
+                <caches>
+                    <audio>{f7eadfa6-22bf-4ad0-9dbd-1ba363c6b278}</audio>
+                    <video>{da0d1245-2241-477a-b086-e6c4f323c658}</video>
+                    <thumb>{d057a3d4-16d5-408b-af05-74a18c97cf40}</thumb>
+                    <waveform>{076f0257-e9a2-457b-a525-0037a231f275}</waveform>
+                </caches>
+                <custom/>
+            </node>
+            <node id="org.olivevideoeditor.Olive.TextAnimationRenderNode">
+                <ptr>140298060210896</ptr>
+                <label></label>
+                <color>-1</color>
+                <input id="enabled_in">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track>true</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="base_in">
+                    <primary>
+                        <standard>
+                            <track></track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="rich_text_in">
+                    <primary>
+                        <standard>
+                            <track>&lt;p style='font-size: 72pt; color: white;'&gt;Sample Text&lt;/p&gt;</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="animators_in">
+                    <primary>
+                        <standard>
+                            <track>&lt;!-- Don't write here. Attach a TextAnimation node --&gt;</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <links/>
+                <connections>
+                    <connection input="animators_in" element="-1">
+                        <output>140298060268736</output>
+                    </connection>
+                    <connection input="rich_text_in" element="-1">
+                        <output>140298060218080</output>
+                    </connection>
+                </connections>
+                <hints/>
+                <caches>
+                    <audio>{17799c0d-9e9f-467e-8a14-63de7a186827}</audio>
+                    <video>{2a993015-a45b-4e5d-a685-17a5cc13e2cd}</video>
+                    <thumb>{1eedab80-6736-4641-88f1-feee31ab0bc2}</thumb>
+                    <waveform>{a371a772-c899-49db-b77b-f1a502d4e755}</waveform>
+                </caches>
+                <custom/>
+            </node>
+            <node id="org.olivevideoeditor.Olive.text3">
+                <ptr>140298060218080</ptr>
+                <label></label>
+                <color>-1</color>
+                <input id="enabled_in">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track>true</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="base_in">
+                    <primary>
+                        <standard>
+                            <track></track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="pos_in">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track>44.5</track>
+                            <track>3</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="size_in">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track>1349</track>
+                            <track>546</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="text_in">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track>&lt;p style=&quot;font-weight: 400;&quot;&gt;&lt;span style=&quot;font-family: Teen; font-size: 90pt; font-weight: 400; font-style: normal; -ove-font-style: Regular; color: #ffffff;&quot;&gt;If you want &lt;/span&gt;&lt;span style=&quot;font-family: Teen; font-size: 100pt; font-weight: 600; font-style: normal; -ove-font-style: Bold; color: #ff0000;&quot;&gt;peace&lt;/span&gt;&lt;/p&gt;&lt;p style=&quot;font-weight: 400;&quot;&gt;&lt;span style=&quot;font-family: Purisa; font-size: 80pt; font-weight: 400; font-style: normal; -ove-font-style: Regular; color: #00ff00;&quot;&gt;prepare to &lt;/span&gt;&lt;/p&gt;&lt;p style=&quot;font-weight: 400;&quot;&gt;&lt;span style=&quot;font-family: 'Stencil Std'; font-size: 90pt; font-weight: 600; font-style: normal; -ove-font-style: Bold; color: #f5c211;&quot;&gt;STUDY HARD&lt;/span&gt;&lt;span style=&quot;font-family: Purisa; font-size: 100pt; font-weight: 400; font-style: normal; -ove-font-style: Regular; color: #ffffff;&quot;&gt; &lt;/span&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt; &lt;/span&gt;&lt;/p&gt;</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="valign_in">
+                    <primary>
+                        <standard>
+                            <track></track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="use_args_in">
+                    <primary>
+                        <standard>
+                            <track>true</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="args_in">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track></track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <links/>
+                <connections/>
+                <hints/>
+                <caches>
+                    <audio>{d51d2813-f4f8-4152-b798-bd3c919a9ace}</audio>
+                    <video>{bd957a5b-8ec4-494f-b818-c5c2d1822102}</video>
+                    <thumb>{195e4c43-8f30-4f5b-a0c6-be879d45b769}</thumb>
+                    <waveform>{0e59489a-c378-4e19-8fc1-b1a73c2221ec}</waveform>
+                </caches>
+                <custom/>
+            </node>
+            <node id="org.olivevideoeditor.Olive.textanimation">
+                <ptr>140298060244592</ptr>
+                <label>L2 Vert stretch</label>
+                <color>-1</color>
+                <input id="enabled_in">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track>true</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="composite_in">
+                    <primary>
+                        <standard>
+                            <track>&lt;!-- Don't write here. Attach a TextAnimation node --&gt;</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="composite_out">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track></track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="feature_in">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track>5</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="from_in">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track>18</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="to_in">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track>29</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="stride_in">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track>0</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="fvalue_in">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track>15</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="overlap_in_in">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track>0.8</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="overlap_out_in">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track>0.8</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="curve_in">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track>4</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="c1_in">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track>1.5</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="c2_in">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track>1</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="alpha_in">
+                    <primary>
+                        <keyframing>1</keyframing>
+                        <standard>
+                            <track>0</track>
+                        </standard>
+                        <keyframes>
+                            <track>
+                                <key input="alpha_in" time="7/5" type="0" inhandlex="0" inhandley="0" outhandlex="0" outhandley="0">0</key>
+                                <key input="alpha_in" time="51264023/21141120" type="0" inhandlex="0" inhandley="0" outhandlex="0" outhandley="0">1</key>
+                            </track>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <links/>
+                <connections>
+                    <connection input="composite_in" element="-1">
+                        <output>140298060304624</output>
+                    </connection>
+                </connections>
+                <hints/>
+                <caches>
+                    <audio>{f4b9a09d-af73-4800-b68f-d26bae5cfea3}</audio>
+                    <video>{0a27993f-1a96-477c-b4cc-e4cff6064c6d}</video>
+                    <thumb>{1a65036e-1172-4a87-96bf-950f77963a11}</thumb>
+                    <waveform>{ed4c6ffc-4291-42c1-99c6-41694ee9131f}</waveform>
+                </caches>
+                <custom/>
+            </node>
+            <node id="org.olivevideoeditor.Olive.textanimation">
+                <ptr>140298060268736</ptr>
+                <label>L1 Horiz stretch</label>
+                <color>-1</color>
+                <input id="enabled_in">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track>true</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="composite_in">
+                    <primary>
+                        <standard>
+                            <track>&lt;!-- Don't write here. Attach a TextAnimation node --&gt;</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="composite_out">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track></track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="feature_in">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track>6</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="from_in">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track>0</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="to_in">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track>17</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="stride_in">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track>1</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="fvalue_in">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track>10</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="overlap_in_in">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track>0.7</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="overlap_out_in">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track>0.7</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="curve_in">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track>4</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="c1_in">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track>1.5</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="c2_in">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track>1</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="alpha_in">
+                    <primary>
+                        <keyframing>1</keyframing>
+                        <standard>
+                            <track>0</track>
+                        </standard>
+                        <keyframes>
+                            <track>
+                                <key input="alpha_in" time="0/1" type="0" inhandlex="0" inhandley="0" outhandlex="0" outhandley="0">0</key>
+                                <key input="alpha_in" time="7/5" type="0" inhandlex="0" inhandley="0" outhandlex="0" outhandley="0">1</key>
+                            </track>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <links/>
+                <connections>
+                    <connection input="composite_in" element="-1">
+                        <output>140298060244592</output>
+                    </connection>
+                </connections>
+                <hints/>
+                <caches>
+                    <audio>{7736acca-2898-4db4-967f-51da004ce128}</audio>
+                    <video>{83154db7-1c3f-4dc0-940d-aba079268ca1}</video>
+                    <thumb>{5e2f8c01-c7fb-4cff-bfa4-81d8ff0eb26f}</thumb>
+                    <waveform>{99b91ac0-50a5-43e6-bf19-8e761187d9d9}</waveform>
+                </caches>
+                <custom/>
+            </node>
+            <node id="org.olivevideoeditor.Olive.textanimation">
+                <ptr>140298060304624</ptr>
+                <label>L2 Transp</label>
+                <color>-1</color>
+                <input id="enabled_in">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track>true</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="composite_in">
+                    <primary>
+                        <standard>
+                            <track>&lt;!-- Don't write here. Attach a TextAnimation node --&gt;</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="composite_out">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track></track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="feature_in">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track>7</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="from_in">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track>18</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="to_in">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track>29</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="stride_in">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track>0</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="fvalue_in">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track>255</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="overlap_in_in">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track>0.8</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="overlap_out_in">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track>0.8</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="curve_in">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track>4</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="c1_in">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track>1.5</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="c2_in">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track>1</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="alpha_in">
+                    <primary>
+                        <keyframing>1</keyframing>
+                        <standard>
+                            <track>0</track>
+                        </standard>
+                        <keyframes>
+                            <track>
+                                <key input="alpha_in" time="7/5" type="0" inhandlex="0" inhandley="0" outhandlex="0" outhandley="0">0</key>
+                                <key input="alpha_in" time="8/5" type="0" inhandlex="0" inhandley="0" outhandlex="0" outhandley="0">1</key>
+                            </track>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <links/>
+                <connections>
+                    <connection input="composite_in" element="-1">
+                        <output>140298060328560</output>
+                    </connection>
+                </connections>
+                <hints/>
+                <caches>
+                    <audio>{e20fb511-ad36-4720-9ebc-254db809e180}</audio>
+                    <video>{fdf2a894-0814-4597-a347-3f73d2a04192}</video>
+                    <thumb>{fb88547f-6958-4fa4-b9bc-48c21be30c17}</thumb>
+                    <waveform>{f80b0976-7b9e-4d18-8e41-1bce9dcbe6d5}</waveform>
+                </caches>
+                <custom/>
+            </node>
+            <node id="org.olivevideoeditor.Olive.textanimation">
+                <ptr>140298060328560</ptr>
+                <label>L3 study</label>
+                <color>-1</color>
+                <input id="enabled_in">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track>true</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="composite_in">
+                    <primary>
+                        <standard>
+                            <track>&lt;!-- Don't write here. Attach a TextAnimation node --&gt;</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="composite_out">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track></track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="feature_in">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track>1</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="from_in">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track>30</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="to_in">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track>35</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="stride_in">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track>0</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="fvalue_in">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track>400</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="overlap_in_in">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track>0.5</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="overlap_out_in">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track>0.5</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="curve_in">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track>5</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="c1_in">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track>2</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="c2_in">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track>1</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="alpha_in">
+                    <primary>
+                        <keyframing>1</keyframing>
+                        <standard>
+                            <track>0</track>
+                        </standard>
+                        <keyframes>
+                            <track>
+                                <key input="alpha_in" time="67/30" type="0" inhandlex="0" inhandley="0" outhandlex="0" outhandley="0">0</key>
+                                <key input="alpha_in" time="106769093/30750720" type="0" inhandlex="0" inhandley="0" outhandlex="0" outhandley="0">1</key>
+                            </track>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <links/>
+                <connections>
+                    <connection input="composite_in" element="-1">
+                        <output>140298060352064</output>
+                    </connection>
+                </connections>
+                <hints/>
+                <caches>
+                    <audio>{fa6a44d3-6f4c-425d-93b3-4ef9eb319a32}</audio>
+                    <video>{b31f040a-b147-44aa-8aa6-098a762176be}</video>
+                    <thumb>{ff294c5c-8efe-4245-b772-f22d7c0d5e96}</thumb>
+                    <waveform>{a0181040-068d-45dd-9594-afe060c900ee}</waveform>
+                </caches>
+                <custom/>
+            </node>
+            <node id="org.olivevideoeditor.Olive.textanimation">
+                <ptr>140298060352064</ptr>
+                <label>L3 hard</label>
+                <color>-1</color>
+                <input id="enabled_in">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track>true</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="composite_in">
+                    <primary>
+                        <standard>
+                            <track>&lt;!-- Don't write here. Attach a TextAnimation node --&gt;</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="composite_out">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track></track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="feature_in">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track>1</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="from_in">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track>36</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="to_in">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track>-1</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="stride_in">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track>0</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="fvalue_in">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track>-600</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="overlap_in_in">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track>0.8</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="overlap_out_in">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track>0.8</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="curve_in">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track>6</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="c1_in">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track>2</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="c2_in">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track>1</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="alpha_in">
+                    <primary>
+                        <keyframing>1</keyframing>
+                        <standard>
+                            <track>0</track>
+                        </standard>
+                        <keyframes>
+                            <track>
+                                <key input="alpha_in" time="14/5" type="0" inhandlex="0" inhandley="0" outhandlex="0" outhandley="0">0</key>
+                                <key input="alpha_in" time="4/1" type="0" inhandlex="0" inhandley="0" outhandlex="0" outhandley="0">1</key>
+                            </track>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <links/>
+                <connections>
+                    <connection input="composite_in" element="-1">
+                        <output>140298060375312</output>
+                    </connection>
+                </connections>
+                <hints/>
+                <caches>
+                    <audio>{00e956fb-faca-4d0a-b2eb-37d144d54e98}</audio>
+                    <video>{ffc46164-d6f9-4b7d-8c1c-0b529ba7e685}</video>
+                    <thumb>{ff98fca9-9b0a-44e0-9e0d-254f7523edf3}</thumb>
+                    <waveform>{feffb3d0-887a-4a92-b942-64a6475951a4}</waveform>
+                </caches>
+                <custom/>
+            </node>
+            <node id="org.olivevideoeditor.Olive.textanimation">
+                <ptr>140298060375312</ptr>
+                <label>L3 transp</label>
+                <color>-1</color>
+                <input id="enabled_in">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track>true</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="composite_in">
+                    <primary>
+                        <standard>
+                            <track>&lt;!-- Don't write here. Attach a TextAnimation node --&gt;</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="composite_out">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track></track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="feature_in">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track>7</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="from_in">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track>36</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="to_in">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track>-1</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="stride_in">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track>0</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="fvalue_in">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track>255</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="overlap_in_in">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track>0.1</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="overlap_out_in">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track>0.2</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="curve_in">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track>1</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="c1_in">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track>2</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="c2_in">
+                    <primary>
+                        <keyframing>0</keyframing>
+                        <standard>
+                            <track>1</track>
+                        </standard>
+                        <keyframes>
+                            <track/>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <input id="alpha_in">
+                    <primary>
+                        <keyframing>1</keyframing>
+                        <standard>
+                            <track>0</track>
+                        </standard>
+                        <keyframes>
+                            <track>
+                                <key input="alpha_in" time="83/30" type="0" inhandlex="0" inhandley="0" outhandlex="0" outhandley="0">0</key>
+                                <key input="alpha_in" time="29/10" type="0" inhandlex="0" inhandley="0" outhandlex="0" outhandley="0">1</key>
+                            </track>
+                        </keyframes>
+                    </primary>
+                    <subelements count="0"/>
+                </input>
+                <links/>
+                <connections/>
+                <hints/>
+                <caches>
+                    <audio>{30b45cd3-6f40-431b-ac49-76e8b9e9945a}</audio>
+                    <video>{ef6fc088-2ebb-4c09-930c-6af79870ad12}</video>
+                    <thumb>{f9bcb677-8968-421c-b1c2-b0cb2795ba94}</thumb>
+                    <waveform>{8d5588ec-6aee-4974-9c7f-94f76f6c262e}</waveform>
+                </caches>
+                <custom/>
+            </node>
+        </nodes>
+        <positions>
+            <context ptr="140298060201840">
+                <node ptr="140298060304624">
+                    <x>-0.923077</x>
+                    <y>0.133333</y>
+                    <expanded>0</expanded>
+                </node>
+                <node ptr="140298060352064">
+                    <x>-0.907298</x>
+                    <y>-2.18667</y>
+                    <expanded>0</expanded>
+                </node>
+                <node ptr="140298060244592">
+                    <x>-0.927021</x>
+                    <y>1.30666</y>
+                    <expanded>0</expanded>
+                </node>
+                <node ptr="140298060328560">
+                    <x>-0.915187</x>
+                    <y>-1.01333</y>
+                    <expanded>0</expanded>
+                </node>
+                <node ptr="140298060210896">
+                    <x>0.85207</x>
+                    <y>0.66667</y>
+                    <expanded>0</expanded>
+                </node>
+                <node ptr="140298060268736">
+                    <x>-0.930967</x>
+                    <y>2.32</y>
+                    <expanded>0</expanded>
+                </node>
+                <node ptr="140298060201840">
+                    <x>1.72782</x>
+                    <y>0.85334</y>
+                    <expanded>0</expanded>
+                </node>
+                <node ptr="140298060218080">
+                    <x>-0.00394802</x>
+                    <y>-0.82667</y>
+                    <expanded>0</expanded>
+                </node>
+                <node ptr="140298060375312">
+                    <x>-0.883629</x>
+                    <y>-3.14667</y>
+                    <expanded>0</expanded>
+                </node>
+            </context>
+        </positions>
+        <properties>
+            <node ptr="140298060304624">
+                <expanded>0</expanded>
+                <x>-0.923077</x>
+                <y>0.133333</y>
+            </node>
+            <node ptr="140298060352064">
+                <expanded>0</expanded>
+                <x>-0.907298</x>
+                <y>-2.18667</y>
+            </node>
+            <node ptr="140298060244592">
+                <expanded>0</expanded>
+                <x>-0.927021</x>
+                <y>1.30666</y>
+            </node>
+            <node ptr="140298060328560">
+                <expanded>0</expanded>
+                <x>-0.915187</x>
+                <y>-1.01333</y>
+            </node>
+            <node ptr="140298060210896">
+                <expanded>0</expanded>
+                <x>0.85207</x>
+                <y>0.66667</y>
+            </node>
+            <node ptr="140298060268736">
+                <expanded>0</expanded>
+                <x>-0.930967</x>
+                <y>2.32</y>
+            </node>
+            <node ptr="140298060201840">
+                <expanded>0</expanded>
+                <x>1.72782</x>
+                <y>0.85334</y>
+            </node>
+            <node ptr="140298060218080">
+                <expanded>0</expanded>
+                <x>-0.00394802</x>
+                <y>-0.82667</y>
+            </node>
+            <node ptr="140298060375312">
+                <expanded>0</expanded>
+                <x>-0.883629</x>
+                <y>-3.14667</y>
+            </node>
+        </properties>
+        <layout>
+            <folders/>
+            <timeline>
+                <sequence>140298059602960</sequence>
+                <state>AAAA/wAAAAEAAAADAAAAxAAAAF0AAAAAAf////8BAAAAAgA=</state>
+            </timeline>
+            <state>AAAA/wAAAAD9AAAAAgAAAAIAAAc4AAACX/wBAAAABvwAAAAAAAADawAAAM4A////+gAAAAEBAAAAAvsAAAAkAEYAbwBvAHQAYQBnAGUAVgBpAGUAdwBlAHIAUABhAG4AZQBsAQAAAAD/////AAAAzgD////7AAAAFABQAGEAcgBhAG0AUABhAG4AZQBsAQAAAAD/////AAAAqAD////7AAAAFABDAHUAcgB2AGUAUABhAG4AZQBsAgAAAmcAAAFfAAACZwAAAV/7AAAAFABTAGMAbwBwAGUAUABhAG4AZQBsAgAAAmcAAAFfAAACZwAAAV/7AAAAJgBTAGUAcQB1AGUAbgBjAGUAVgBpAGUAdwBlAHIAUABhAG4AZQBsAQAAA3EAAAPHAAABNAD////7AAAAIgBQAGkAeABlAGwAUwBhAG0AcABsAGUAcgBQAGEAbgBlAGwCAAACZwAAAV8AAAJnAAABX/sAAAAaAE0AdQBsAHQAaQBDAGEAbQBQAGEAbgBlAGwCAAACaAAAAV8AAAJoAAABXwAAAAMAAAc4AAABWfwBAAAABfsAAAAYAFAAcgBvAGoAZQBjAHQAUABhAG4AZQBsAQAAAAAAAAFDAAAA7QD////7AAAAEgBUAG8AbwBsAFAAYQBuAGUAbAEAAAFJAAAAUAAAAEkA/////AAAAZ8AAAUgAAAA0gD////6AAAAAQIAAAAC+wAAABIATgBvAGQAZQBQAGEAbgBlAGwBAAAAAP////8AAACBAP////sAAAAaAFQAaQBtAGUAbABpAG4AZQBQAGEAbgBlAGwBAAACngAAATwAAAE8AP////sAAAAgAFQAYQBzAGsATQBhAG4AYQBnAGUAcgBQAGEAbgBlAGwCAAACZwAAAV8AAAJnAAABX/sAAAAYAEEAdQBkAGkAbwBNAG8AbgBpAHQAbwByAQAABsUAAABzAAAAOgD///8AAAc4AAAAAAAAAAQAAAAEAAAACAAAAAj8AAAAAA==</state>
+        </layout>
+    </nodes>
+</olive>
