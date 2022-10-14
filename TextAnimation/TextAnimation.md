@@ -13,7 +13,7 @@ The setup in picture above will produce the following output:
 
 With default values, the vertical offset of each letter is animated from 250 pixels to 0, with a timing that is specific for a single letter (more on this later).
 Each animator node animates one aspect (position, rotation, scale, ...) of a subset of the text that is plugs into. Each letter is animated from with its own timing from the start value to zero.
-We will now analyse each input of this node to see its meaning and usage.
+We will now analyze each input of this node to see its meaning and usage.
 
 ### Composite
 This input can be connected to the output of another Text-Animation node in order to create a composition of animations. You can cascade as many animations as you want; each one animates a different feature and/or a different subset of the text.
@@ -27,9 +27,9 @@ This is the aspect of the text that is animated. Supported features are:
    | Horizontal position  |  <video src="video/FEAT_horiz_pos.mp4" controls="controls" style="max-width: 380px;"></video>    |  Positive means "downward", negative means "upward"  |
    | Rotation             |  <video src="video/FEAT_rotation.mp4" controls="controls" style="max-width: 380px;"></video>    |  Angle in degrees. Positive means clockwise  |
    | Spacing              |  <video src="video/FEAT_spacing.mp4" controls="controls" style="max-width: 380px;"></video>    |   |
-   | Horizontal stretch   |  <video src="video/FEAT_horiz_scale.mp4" controls="controls" style="max-width: 380px;"></video>    | Use 0 for no stretch. Values from 0 to -1 compress, while greater than 1 exapnd |
-   | Vertical stretch     |  <video src="video/FEAT_ver_scale.mp4" controls="controls" style="max-width: 380px;"></video>    | Use 0 for no stretch. Values from 0 to -1 compress, while greater than 1 exapnd |
-   | Transparency         |  <video src="video/FEAT_transparency.mp4" controls="controls" style="max-width: 380px;"></video>    | Use 0 for fully opaque and 255 for full transaprency |
+   | Horizontal stretch   |  <video src="video/FEAT_horiz_scale.mp4" controls="controls" style="max-width: 380px;"></video>    | Use 0 for no stretch. Values from 0 to -1 compress, while greater than 1 expand |
+   | Vertical stretch     |  <video src="video/FEAT_ver_scale.mp4" controls="controls" style="max-width: 380px;"></video>    | Use 0 for no stretch. Values from 0 to -1 compress, while greater than 1 expand |
+   | Transparency         |  <video src="video/FEAT_transparency.mp4" controls="controls" style="max-width: 380px;"></video>    | Use 0 for fully opaque and 255 for full transparency |
 
 
 ### First Index
@@ -43,16 +43,16 @@ If this value is lower than "First index", nothing is animated.
 When this value is 0, the animation is applied to all characters from first to last index. If greater than 0, this is the number of characters that are skipped (animation not applied) for every character to which animation is applied.
 
 ### Value
-This is the entity of the animation, such as the size of the displacement or the angle of the rotation. Value 0 means "feature not animated": position zero means no translation, rotation zero means no rotation but also stretch zero means no stretch (while this may be not intuitive as "scale" 1 means no scale). Transparency 0 means no transaprency, or fully opaque.
+This is the entity of the animation, such as the size of the displacement or the angle of the rotation. Value 0 means "feature not animated": position zero means no translation, rotation zero means no rotation but also stretch zero means no stretch (while this may be not intuitive as "scale" 1 means no scale). Transparency 0 means no transparency, or fully opaque.
 
 ### Start timing /  End Timing
 These parameters are used to change the timing of the animation. Suppose we have a text with 5 letters with a feature animated from 1 to 0. In the default case, when both "Start timing" and "End timing" are equal to 1.
 This means that each letter (including white spaces) are animated in a dedicated time slot. Each letter starts its animation when the previous one ends.
-The graph below shows how the vale changes over time, (or, more correclty, over "Progress" changing from 0 to 1).
+The graph below shows how the vale changes over time, (or, more correctly, over "Progress" changing from 0 to 1).
 
 ![graph_1_1](images/timing_1_1.jpg)   <video src="video/TIME_1_1.mp4" controls="controls" style="max-width: 380px;"></video>
 
-In point A the anmation is not started ("Progress" = 0); in point T the animation is over ("Progress" = 1).
+In point A the animation is not started ("Progress" = 0); in point T the animation is over ("Progress" = 1).
 
 Changing the value of "Start timing" to values lower than 1 has the effect to compress point B,C,D,E closer to point A, so that each letter starts its animation earlier. When "Start timing" is 0, points A to E collapse in a single point, so that all letters start their animation at the begin.
 
@@ -76,7 +76,7 @@ This is the shape of the curve used to animate a value. Below are the plots of s
 When Progress is 0, the curve has always a value of 1, meaning that the feature being animated is at the highest value (equal to input "Value").
 When progress is 1, the curve has always a value of 0, meaning that the animation is complete (each letter is in the definitive state).
 
-Each curve can be modified by "Curve Modifier 1" and "Curve Modifier 2" (see below). The following polts refer to value 1 for both modifiers.
+Some curve can be modified by "Curve Modifier 1" and "Curve Modifier 2" (see below). 
 
 
 Supported curves are:
@@ -117,7 +117,7 @@ The curves that are affected by this coefficient are:
 ### Progress
 
 This value is in range 0 to 1 and must be key-framed in such range to let animation happen. When progress is 0, the animation is not yet started; when progress is 1, the animation is complete.
-There are cases when Progress can be animated from 1 to 0 to obtain a specular effect.
+There are cases when Progress can be animated from 1 to 0 to obtain a reversed effect.
 
 
 ## Examples
