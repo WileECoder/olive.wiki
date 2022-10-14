@@ -10,6 +10,8 @@ The following picture show the Text-Animation node setup with default values. Th
 
 The setup in picture above will produce the following output:
 
+![image](images/base_node_setup.png)
+
 
 With default values, the vertical offset of each letter is animated from 250 pixels to 0, with a timing that is specific for a single letter (more on this later).
 Each animator node animates one aspect (position, rotation, scale, ...) of a subset of the text that is plugs into. Each letter is animated from with its own timing from the start value to zero.
@@ -50,7 +52,7 @@ These parameters are used to change the timing of the animation. Suppose we have
 This means that each letter (including white spaces) are animated in a dedicated time slot. Each letter starts its animation when the previous one ends.
 The graph below shows how the vale changes over time, (or, more correctly, over "Progress" changing from 0 to 1).
 
-![graph_1_1](images/timing_1_1.jpg)   <video src="video/TIME_1_1.mp4" controls="controls" style="max-width: 380px;"></video>
+![graph_1_1](./images/timing_1_1.jpg)   <video src="video/TIME_1_1.mp4" controls="controls" style="max-width: 380px;"></video>
 
 In point A the animation is not started ("Progress" = 0); in point T the animation is over ("Progress" = 1).
 
@@ -58,11 +60,11 @@ Changing the value of "Start timing" to values lower than 1 has the effect to co
 
 Changing the value of "End timing" to values lower than 1 has the effect to compress point P,Q,R,S closer to point T, so that each letter ends its animation later. When "End timing" is 0, points P to T collapse in a single point, so that all letters finish their animation at the end.
 
-![graph_0_1](images/timing_0_1.jpg)   <video src="video/TIME_0_1.mp4" controls="controls" style="max-width: 380px;"></video>
+![graph_0_1](./images/timing_0_1.jpg)   <video src="video/TIME_0_1.mp4" controls="controls" style="max-width: 380px;"></video>
 
-![graph_1_0](images/timing_1_0.jpg)   <video src="video/TIME_1_0.mp4" controls="controls" style="max-width: 380px;"></video>
+![graph_1_0](./images/timing_1_0.jpg)   <video src="video/TIME_1_0.mp4" controls="controls" style="max-width: 380px;"></video>
 
-![graph_05_05](images/timing_05_05.jpg)   <video src="video/TIME_05_05.mp4" controls="controls" style="max-width: 380px;"></video>
+![graph_05_05](./images/timing_05_05.jpg)   <video src="video/TIME_05_05.mp4" controls="controls" style="max-width: 380px;"></video>
 
 There is also the trivial case when both "Start timing" and "End Timing" are zero: in this case all letters start at point A and finish at point T, so that the whole text moves as it would with the Transform node.
 
@@ -83,13 +85,13 @@ Supported curves are:
 
    |                      |      |    |
    |:-------------------- |:----:|:---|
-   | Step                 |  ![step_chart](images/chart_step.jpg)    | <video src="video/CURVE_step.mp4" controls="controls" style="max-width: 380px;"></video> |
-   | Linear               |  ![linear_chart](images/chart_linear.jpg)  | <video src="video/CURVE_linear.mp4" controls="controls" style="max-width: 380px;"></video> |
-   | Ease Out Sine        |  ![sine_chart](images/chart_sine.jpg)    | <video src="video/CURVE_sine.mp4" controls="controls" style="max-width: 380px;"></video> |
-   | Ease Out Quad        |  ![quad_chart](images/chart_quad.jpg)    | <video src="video/CURVE_quad.mp4" controls="controls" style="max-width: 380px;"></video> |
-   | Ease Out Back        |  ![back_chart](images/chart_back.jpg)    | <video src="video/CURVE_back.mp4" controls="controls" style="max-width: 380px;"></video> |
-   | Ease Out Elastic     |  ![elastic_chart](images/chart_elastic.jpg) | <video src="video/CURVE_elastic.mp4" controls="controls" style="max-width: 380px;"></video> |
-   | Ease Out Bounce      |  ![bounce_chart](images/chart_bounce.jpg)  | <video src="video/CURVE_bounce.mp4" controls="controls" style="max-width: 380px;"></video> |
+   | Step                 |  ![step_chart](./images/chart_step.jpg)    | <video src="./video/CURVE_step.mp4" controls="controls" style="max-width: 380px;"></video> |
+   | Linear               |  ![linear_chart](./images/chart_linear.jpg)  | <video src="./video/CURVE_linear.mp4" controls="controls" style="max-width: 380px;"></video> |
+   | Ease Out Sine        |  ![sine_chart](./images/chart_sine.jpg)    | <video src="./video/CURVE_sine.mp4" controls="controls" style="max-width: 380px;"></video> |
+   | Ease Out Quad        |  ![quad_chart](./images/chart_quad.jpg)    | <video src="./video/CURVE_quad.mp4" controls="controls" style="max-width: 380px;"></video> |
+   | Ease Out Back        |  ![back_chart](./images/chart_back.jpg)    | <video src="./video/CURVE_back.mp4" controls="controls" style="max-width: 380px;"></video> |
+   | Ease Out Elastic     |  ![elastic_chart](./images/chart_elastic.jpg) | <video src="./video/CURVE_elastic.mp4" controls="controls" style="max-width: 380px;"></video> |
+   | Ease Out Bounce      |  ![bounce_chart](./images/chart_bounce.jpg)  | <video src="./video/CURVE_bounce.mp4" controls="controls" style="max-width: 380px;"></video> |
 
 (All samples have Start Timing and End Timing set to 0.5)
 
@@ -125,24 +127,23 @@ This section holds a gallery of node setups that can be downloaded and pasted in
 
 The fonts I have used in these examples are the following:
 
-[Purisa](fonts/Purisa.ttf)
+[Purisa](./fonts/Purisa.ttf)
 
-[StencilStd](fonts/StencilStd.otf)
+[StencilStd](./fonts/StencilStd.otf)
 
-[teen_light](fonts/teen_light.ttf)
+[teen_light](./fonts/teen_light.ttf)
 
-[Ubuntu-B](fonts/Ubuntu-B.ttf)
+[Ubuntu-B](./fonts/Ubuntu-B.ttf)
 
-[Ubuntu-R](fonts/Ubuntu-R.ttf)
+[Ubuntu-R](./fonts/Ubuntu-R.ttf)
 
 
    |                      |      |
    |:-------------------- |:----:|
-   |  [sample1](nodes/sample1.xml) |  <video src="video/sample1.mp4" controls="controls" style="max-width: 380px;"></video>  |
-   |  [sample2](nodes/sample2.xml) |  <video src="video/sample2.mp4" controls="controls" style="max-width: 380px;"></video>  |
-   |  [sample3](nodes/sample3.xml) |  <video src="video/sample3.mp4" controls="controls" style="max-width: 380px;"></video>  |
-   |  [sample4](nodes/sample4.xml) |  <video src="video/sample4.mp4" controls="controls" style="max-width: 380px;"></video>  |
-   |  [sample5](nodes/sample5.xml) |  <video src="video/sample5.mp4" controls="controls" style="max-width: 380px;"></video>  |
-   |  [sample6](nodes/sample6.xml) |  <video src="video/sample6.mp4" controls="controls" style="max-width: 380px;"></video>  |
-   |  [sample7](nodes/sample7.xml) |  <video src="video/sample7.mp4" controls="controls" style="max-width: 380px;"></video>  |
-
+   |  [sample1](./nodes/sample1.xml) |  <video src="./video/sample1.mp4" controls="controls" style="max-width: 380px;"></video>  |
+   |  [sample2](./nodes/sample2.xml) |  <video src="./video/sample2.mp4" controls="controls" style="max-width: 380px;"></video>  |
+   |  [sample3](./nodes/sample3.xml) |  <video src="./video/sample3.mp4" controls="controls" style="max-width: 380px;"></video>  |
+   |  [sample4](./nodes/sample4.xml) |  <video src="./video/sample4.mp4" controls="controls" style="max-width: 380px;"></video>  |
+   |  [sample5](./nodes/sample5.xml) |  <video src="./video/sample5.mp4" controls="controls" style="max-width: 380px;"></video>  |
+   |  [sample6](./nodes/sample6.xml) |  <video src="./video/sample6.mp4" controls="controls" style="max-width: 380px;"></video>  |
+   |  [sample7](./nodes/sample7.xml) |  <video src="./video/sample7.mp4" controls="controls" style="max-width: 380px;"></video>  |
