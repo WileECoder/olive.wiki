@@ -1,5 +1,8 @@
 # Text animation node
 <br>
+
+![test](./test.gif)
+
 This wiki shows how to use the Text-Animation node in Olive 0.2 and how to compose several Text-Animation nodes to create complex text animations.
 
 > NOTE: The contents of this page are applicable when [PR 1974](https://github.com/olive-editor/olive/pull/1974) is merged.
@@ -28,7 +31,7 @@ This is the aspect of the text that is animated. Supported features are:
    | Vertical position    |  <video src="video/FEAT_vertical_pos.mp4" controls="controls" style="max-width: 380px;"></video>    |  Positive means "rightward", negative means "leftward"  |
    | Horizontal position  |  <video src="video/FEAT_horiz_pos.mp4" controls="controls" style="max-width: 380px;"></video>    |  Positive means "downward", negative means "upward"  |
    | Rotation             |  <video src="video/FEAT_rotation.mp4" controls="controls" style="max-width: 380px;"></video>    |  Angle in degrees. Positive means clockwise  |
-   | Spacing              |  <video src="video/FEAT_spacing.mp4" controls="controls" style="max-width: 380px;"></video>    |   |
+   | Spacing              |  <video src="video/FEAT_spacing.mp4" controls="controls" style="max-width: 380px;"></video>    |  Space between letters. The first letter keeps its position |
    | Horizontal stretch   |  <video src="video/FEAT_horiz_scale.mp4" controls="controls" style="max-width: 380px;"></video>    | Use 0 for no stretch. Values from 0 to -1 compress, while greater than 1 expand |
    | Vertical stretch     |  <video src="video/FEAT_ver_scale.mp4" controls="controls" style="max-width: 380px;"></video>    | Use 0 for no stretch. Values from 0 to -1 compress, while greater than 1 expand |
    | Transparency         |  <video src="video/FEAT_transparency.mp4" controls="controls" style="max-width: 380px;"></video>    | Use 0 for fully opaque and 255 for full transparency |
