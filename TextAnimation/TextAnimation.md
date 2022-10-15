@@ -1,8 +1,6 @@
 # Text animation node
 <br>
 
-![test](./test.gif)
-
 This wiki shows how to use the Text-Animation node in Olive 0.2 and how to compose several Text-Animation nodes to create complex text animations.
 
 > NOTE: The contents of this page are applicable when [PR 1974](https://github.com/olive-editor/olive/pull/1974) is merged.
@@ -92,7 +90,7 @@ Supported curves are:
    | Linear               |  ![linear_chart](./images/chart_linear.jpg)  | <video src="./video/CURVE_linear.mp4" controls="controls" style="max-width: 380px;"></video> |
    | Ease Out Sine        |  ![sine_chart](./images/chart_sine.jpg)    | <video src="./video/CURVE_sine.mp4" controls="controls" style="max-width: 380px;"></video> |
    | Ease Out Quad        |  ![quad_chart](./images/chart_quad.jpg)    | <video src="./video/CURVE_quad.mp4" controls="controls" style="max-width: 380px;"></video> |
-   | Ease Out Back        |  ![back_chart](./images/chart_back.jpg)    | <video src="./video/CURVE_back.gif" controls="controls" style="max-width: 380px;"></video> |
+   | Ease Out Back        |  ![back_chart](./images/chart_back.jpg)    | ![curve_ease_back](./video/CURVE_back.gif) |
    | Ease Out Elastic     |  ![elastic_chart](./images/chart_elastic.jpg) | <video src="./video/CURVE_elastic.mp4" controls="controls" style="max-width: 380px;"></video> |
    | Ease Out Bounce      |  ![bounce_chart](./images/chart_bounce.jpg)  | <video src="./video/CURVE_bounce.mp4" controls="controls" style="max-width: 380px;"></video> |
 
