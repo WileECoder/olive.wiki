@@ -7,11 +7,11 @@ This wiki shows how to use the Text-Animation node in Olive 0.2 and how to compo
 
 The following picture show the Text-Animation node setup with default values. The output of the Text-Animation node can be plugged in a Text node to produce a default animation.
 
-![image](images/base_node_setup.png)
+![image](./images/base_node_setup.png)
 
 The setup in picture above will produce the following output:
 
-![image](images/base_node_setup.png)
+![image](./images/base_node_setup.png)
 
 
 With default values, the vertical offset of each letter is animated from 250 pixels to 0, with a timing that is specific for a single letter (more on this later).
@@ -26,13 +26,13 @@ This is the aspect of the text that is animated. Supported features are:
 
    |                      |      |    |
    |---------------------:|:----:|:---|
-   | Vertical position    |  <video src="video/FEAT_vertical_pos.mp4" controls="controls" style="max-width: 380px;"></video>    |  Positive means "rightward", negative means "leftward"  |
-   | Horizontal position  |  <video src="video/FEAT_horiz_pos.mp4" controls="controls" style="max-width: 380px;"></video>    |  Positive means "downward", negative means "upward"  |
-   | Rotation             |  <video src="video/FEAT_rotation.mp4" controls="controls" style="max-width: 380px;"></video>    |  Angle in degrees. Positive means clockwise  |
-   | Spacing              |  <video src="video/FEAT_spacing.mp4" controls="controls" style="max-width: 380px;"></video>    |  Space between letters. The first letter keeps its position |
-   | Horizontal stretch   |  <video src="video/FEAT_horiz_scale.mp4" controls="controls" style="max-width: 380px;"></video>    | Use 0 for no stretch. Values from 0 to -1 compress, while greater than 1 expand |
-   | Vertical stretch     |  <video src="video/FEAT_ver_scale.mp4" controls="controls" style="max-width: 380px;"></video>    | Use 0 for no stretch. Values from 0 to -1 compress, while greater than 1 expand |
-   | Transparency         |  <video src="video/FEAT_transparency.mp4" controls="controls" style="max-width: 380px;"></video>    | Use 0 for fully opaque and 255 for full transparency |
+   | Vertical position    |  ![feature_vertical_position](./video/FEAT_vertical_pos.gif) | Positive means "rightward", negative means "leftward" |
+   | Horizontal position  |  ![feature_horizontal_position](./video/FEAT_horiz_pos.gif) | Positive means "downward", negative means "upward" |
+   | Rotation             |  ![feature_rotation](./video/FEAT_rotation.gif) | Angle in degrees. Positive means clockwise |
+   | Spacing              |  ![feature_spacing](./video/FEAT_spacing.gif) | Space between letters. The first letter keeps its position |
+   | Horizontal stretch   |  ![feature_horizital_scale](./video/FEAT_horiz_scale.gif) | Use 0 for no stretch. Values from 0 to -1 compress, while greater than 1 expand |
+   | Vertical stretch     |  ![feature_vertical_scale](./video/FEAT_ver_scale.gif) | Use 0 for no stretch. Values from 0 to -1 compress, while greater than 1 expand |
+   | Transparency         |  ![feature_transparency](./video/FEAT_transparency.gif) | Use 0 for fully opaque and 255 for full transparency |
 
 
 ### First Index
@@ -53,7 +53,7 @@ These parameters are used to change the timing of the animation. Suppose we have
 This means that each letter (including white spaces) are animated in a dedicated time slot. Each letter starts its animation when the previous one ends.
 The graph below shows how the vale changes over time, (or, more correctly, over "Progress" changing from 0 to 1).
 
-![graph_1_1](./images/timing_1_1.jpg)   <video src="video/TIME_1_1.mp4" controls="controls" style="max-width: 380px;"></video>
+![graph_1_1](./images/timing_1_1.jpg)   ![](./video/TIME_1_1.gif)
 
 In point A the animation is not started ("Progress" = 0); in point T the animation is over ("Progress" = 1).
 
@@ -61,15 +61,15 @@ Changing the value of "Start timing" to values lower than 1 has the effect to co
 
 Changing the value of "End timing" to values lower than 1 has the effect to compress point P,Q,R,S closer to point T, so that each letter ends its animation later. When "End timing" is 0, points P to T collapse in a single point, so that all letters finish their animation at the end.
 
-![graph_0_1](./images/timing_0_1.jpg)   <video src="video/TIME_0_1.mp4" controls="controls" style="max-width: 380px;"></video>
+![graph_0_1](./images/timing_0_1.jpg)   ![graph_0_1](./video/TIME_0_1.gif)
 
-![graph_1_0](./images/timing_1_0.jpg)   <video src="video/TIME_1_0.mp4" controls="controls" style="max-width: 380px;"></video>
+![graph_1_0](./images/timing_1_0.jpg)   ![graph_1_0](./video/TIME_1_0.gif)
 
-![graph_05_05](./images/timing_05_05.jpg)   <video src="video/TIME_05_05.mp4" controls="controls" style="max-width: 380px;"></video>
+![graph_05_05](./images/timing_05_05.jpg)   ![graph_05_05](./video/TIME_05_05.gif)
 
 There is also the trivial case when both "Start timing" and "End Timing" are zero: in this case all letters start at point A and finish at point T, so that the whole text moves as it would with the Transform node.
 
-<video src="video/TIME_0_0.mp4" controls="controls" style="max-width: 380px;"></video>
+![graph_05_05](./video/TIME_0_0.gif)
 
 This may still be useful to move the whole text along a specific curve (see below), that may be hard to create manually.
 
