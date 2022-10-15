@@ -92,7 +92,7 @@ Supported curves are:
    | Linear               |  ![linear_chart](./images/chart_linear.jpg)  | <video src="./video/CURVE_linear.mp4" controls="controls" style="max-width: 380px;"></video> |
    | Ease Out Sine        |  ![sine_chart](./images/chart_sine.jpg)    | <video src="./video/CURVE_sine.mp4" controls="controls" style="max-width: 380px;"></video> |
    | Ease Out Quad        |  ![quad_chart](./images/chart_quad.jpg)    | <video src="./video/CURVE_quad.mp4" controls="controls" style="max-width: 380px;"></video> |
-   | Ease Out Back        |  ![back_chart](./images/chart_back.jpg)    | <video src="./video/CURVE_back.mp4" controls="controls" style="max-width: 380px;"></video> |
+   | Ease Out Back        |  ![back_chart](./images/chart_back.jpg)    | <video src="./video/CURVE_back.gif" controls="controls" style="max-width: 380px;"></video> |
    | Ease Out Elastic     |  ![elastic_chart](./images/chart_elastic.jpg) | <video src="./video/CURVE_elastic.mp4" controls="controls" style="max-width: 380px;"></video> |
    | Ease Out Bounce      |  ![bounce_chart](./images/chart_bounce.jpg)  | <video src="./video/CURVE_bounce.mp4" controls="controls" style="max-width: 380px;"></video> |
 
