@@ -86,13 +86,13 @@ Supported curves are:
 
    |                      |      |    |
    |:-------------------- |:----:|:---|
-   | Step                 |  ![step_chart](./images/chart_step.jpg)    | <video src="./video/CURVE_step.mp4" controls="controls" style="max-width: 380px;"></video> |
-   | Linear               |  ![linear_chart](./images/chart_linear.jpg)  | <video src="./video/CURVE_linear.mp4" controls="controls" style="max-width: 380px;"></video> |
-   | Ease Out Sine        |  ![sine_chart](./images/chart_sine.jpg)    | <video src="./video/CURVE_sine.mp4" controls="controls" style="max-width: 380px;"></video> |
-   | Ease Out Quad        |  ![quad_chart](./images/chart_quad.jpg)    | <video src="./video/CURVE_quad.mp4" controls="controls" style="max-width: 380px;"></video> |
+   | Step                 |  ![step_chart](./images/chart_step.jpg)    | ![curve_ease_back](./video/CURVE_step.gif) |
+   | Linear               |  ![linear_chart](./images/chart_linear.jpg)  | ![curve_ease_back](./video/CURVE_linear.gif) |
+   | Ease Out Sine        |  ![sine_chart](./images/chart_sine.jpg)    | ![curve_ease_back](./video/CURVE_sine.gif) |
+   | Ease Out Quad        |  ![quad_chart](./images/chart_quad.jpg)    | ![curve_ease_back](./video/CURVE_quad.gif) |
    | Ease Out Back        |  ![back_chart](./images/chart_back.jpg)    | ![curve_ease_back](./video/CURVE_back.gif) |
-   | Ease Out Elastic     |  ![elastic_chart](./images/chart_elastic.jpg) | <video src="./video/CURVE_elastic.mp4" controls="controls" style="max-width: 380px;"></video> |
-   | Ease Out Bounce      |  ![bounce_chart](./images/chart_bounce.jpg)  | <video src="./video/CURVE_bounce.mp4" controls="controls" style="max-width: 380px;"></video> |
+   | Ease Out Elastic     |  ![elastic_chart](./images/chart_elastic.jpg) | ![curve_ease_back](./video/CURVE_elastic.gif) |
+   | Ease Out Bounce      |  ![bounce_chart](./images/chart_bounce.jpg)  | ![curve_ease_back](./video/CURVE_bounce.gif) |
 
 (All samples have Start Timing and End Timing set to 0.5)
 
@@ -141,10 +141,10 @@ The fonts I have used in these examples are the following:
 
    |                      |      |
    |:-------------------- |:----:|
-   |  [sample1](./nodes/sample1.xml) |  <video src="./video/sample1.mp4" controls="controls" style="max-width: 380px;"></video>  |
-   |  [sample2](./nodes/sample2.xml) |  <video src="./video/sample2.mp4" controls="controls" style="max-width: 380px;"></video>  |
-   |  [sample3](./nodes/sample3.xml) |  <video src="./video/sample3.mp4" controls="controls" style="max-width: 380px;"></video>  |
-   |  [sample4](./nodes/sample4.xml) |  <video src="./video/sample4.mp4" controls="controls" style="max-width: 380px;"></video>  |
-   |  [sample5](./nodes/sample5.xml) |  <video src="./video/sample5.mp4" controls="controls" style="max-width: 380px;"></video>  |
-   |  [sample6](./nodes/sample6.xml) |  <video src="./video/sample6.mp4" controls="controls" style="max-width: 380px;"></video>  |
-   |  [sample7](./nodes/sample7.xml) |  <video src="./video/sample7.mp4" controls="controls" style="max-width: 380px;"></video>  |
+   |  [sample1](./nodes/sample1.xml) | ![curve_ease_back](./video/sample1.gif)  |
+   |  [sample2](./nodes/sample2.xml) | ![curve_ease_back](./video/sample2.gif)  |
+   |  [sample3](./nodes/sample3.xml) | ![curve_ease_back](./video/sample3.gif)  |
+   |  [sample4](./nodes/sample4.xml) | ![curve_ease_back](./video/sample4.gif)  |
+   |  [sample5](./nodes/sample5.xml) | ![curve_ease_back](./video/sample5.gif)  |
+   |  [sample6](./nodes/sample6.xml) | ![curve_ease_back](./video/sample6.gif)  |
+   |  [sample7](./nodes/sample7.xml) | ![curve_ease_back](./video/sample7.gif)  |
