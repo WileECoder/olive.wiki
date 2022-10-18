@@ -29,7 +29,7 @@ This is the aspect of the text that is animated. Supported features are:
 
    |                      |      |    |
    |---------------------:|:----:|:---|
-   | Vertical position    |  ![feature_vertical_position](./video/FEAT_vertical_pos.gif) | Positive means "rightward", negative means "leftward" |
+   | Vertical position    |  [[(./video/FEAT_vertical_pos.gif)]] | Positive means "rightward", negative means "leftward" |
    | Horizontal position  |  ![feature_horizontal_position](./video/FEAT_horiz_pos.gif) | Positive means "downward", negative means "upward" |
    | Rotation             |  ![feature_rotation](./video/FEAT_rotation.gif) | Angle in degrees. Positive means clockwise |
    | Spacing              |  ![feature_spacing](./video/FEAT_spacing.gif) | Space between letters. The first letter keeps its position |
