@@ -18,9 +18,6 @@ With default values, the vertical offset of each letter is animated from 250 pix
 Each animator node animates one aspect (position, rotation, scale, ...) of a subset of the text that is plugs into. Each letter is animated from with its own timing from the start value to zero.
 We will now analyze each input of this node to see its meaning and usage.
 
-.
-
-
 ### Composite
 This input can be connected to the output of another Text-Animation node in order to create a composition of animations. You can cascade as many animations as you want; each one animates a different feature and/or a different subset of the text.
 
@@ -56,7 +53,7 @@ These parameters are used to change the timing of the animation. Suppose we have
 This means that each letter (including white spaces) are animated in a dedicated time slot. Each letter starts its animation when the previous one ends.
 The graph below shows how the vale changes over time, (or, more correctly, over "Progress" changing from 0 to 1).
 
-![graph_1_1](./images/timing_1_1.jpg)   ![](./video/TIME_1_1.gif)
+![graph_1_1](images/timing_1_1.jpg)   ![](./video/TIME_1_1.gif)
 
 In point A the animation is not started ("Progress" = 0); in point T the animation is over ("Progress" = 1).
 
