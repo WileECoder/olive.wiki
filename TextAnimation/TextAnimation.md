@@ -18,6 +18,9 @@ With default values, the vertical offset of each letter is animated from 250 pix
 Each animator node animates one aspect (position, rotation, scale, ...) of a subset of the text that is plugs into. Each letter is animated from with its own timing from the start value to zero.
 We will now analyze each input of this node to see its meaning and usage.
 
+.
+
+
 ### Composite
 This input can be connected to the output of another Text-Animation node in order to create a composition of animations. You can cascade as many animations as you want; each one animates a different feature and/or a different subset of the text.
 
