@@ -9,13 +9,10 @@ The following picture show the Text-Animation node setup with default values. Th
 
 ![image](./images/base_node_setup.png)
 
-The setup in picture above will produce the following output:
+The setup in picture above will produce a default animation.
 
-![image](./images/base_node_setup.png)
-
-
-With default values, the vertical offset of each letter is animated from 250 pixels to 0, with a timing that is specific for a single letter (more on this later).
-Each animator node animates one aspect (position, rotation, scale, ...) of a subset of the text that is plugs into. Each letter is animated from with its own timing from the start value to zero.
+With default values, the vertical offset of each letter is animated from 250 pixels to 0, with a timing overlap (more on this later).
+Each animator node animates one aspect (position, rotation, scale, ...) of a part of the text that is plugs into. Each letter is animated from with its own timing from the start value to zero.
 We will now analyze each input of this node to see its meaning and usage.
 
 ### Composite
@@ -26,13 +23,13 @@ This is the aspect of the text that is animated. Supported features are:
 
    |                      |      |    |
    |---------------------:|:----:|:---|
-   | Vertical position    |  ![feature_vert_pos](./video/FEAT_vertical_pos.gif) | Positive means "rightward", negative means "leftward" |
-   | Horizontal position  |  ![feature_horiz_pos](./video/FEAT_horiz_pos.gif) | Positive means "downward", negative means "upward" |
-   | Rotation             |  ![feature_rotation](./video/FEAT_rotation.gif) | Angle in degrees. Positive means clockwise |
-   | Spacing              |  ![feature_spacing](./video/FEAT_spacing.gif) | Space between letters. The first letter keeps its position |
-   | Horizontal stretch   |  ![feature_horizital_scale](./video/FEAT_horiz_scale.gif) | Use 0 for no stretch. Values from 0 to -1 compress, while greater than 1 expand |
-   | Vertical stretch     |  ![feature_vertical_scale](./video/FEAT_ver_scale.gif) | Use 0 for no stretch. Values from 0 to -1 compress, while greater than 1 expand |
-   | Transparency         |  ![feature_transparency](./video/FEAT_transparency.gif) | Use 0 for fully opaque and 255 for full transparency |
+   | Vertical position    |  [![feature_vert_pos](./video/FEAT_vertical_pos.jpg)](./video/FEAT_vertical_pos.mp4) | Positive means "rightward", negative means "leftward" |
+   | Horizontal position  |  [![feature_horiz_pos](./video/FEAT_horiz_pos.jpg)](./video/FEAT_horiz_pos.mp4) | Positive means "downward", negative means "upward" |
+   | Rotation             |  [![feature_rotation](./video/FEAT_rotation.jpg)](./video/FEAT_rotation.mp4) | Angle in degrees. Positive means clockwise |
+   | Spacing              |  [![feature_spacing](./video/FEAT_spacing.jpg)](./video/FEAT_spacing.mp4) | Space between letters. The first letter keeps its position |
+   | Horizontal stretch   |  [![feature_horizital_scale](./video/FEAT_horiz_scale.jpg)](./video/FEAT_horiz_scale.mp4) | Use 0 for no stretch. Values from 0 to -1 compress, while greater than 1 expand |
+   | Vertical stretch     |  [![feature_vertical_scale](./video/FEAT_ver_scale.jpg)](./video/FEAT_ver_scale.mp4) | Use 0 for no stretch. Values from 0 to -1 compress, while greater than 1 expand |
+   | Transparency         |  [![feature_transparency](./video/FEAT_transparency.jpg)](./video/FEAT_transparency.mp4) | Use 0 for fully opaque and 255 for full transparency |
 
 
 ### First Index
@@ -53,7 +50,7 @@ These parameters are used to change the timing of the animation. Suppose we have
 This means that each letter (including white spaces) are animated in a dedicated time slot. Each letter starts its animation when the previous one ends.
 The graph below shows how the vale changes over time, (or, more correctly, over "Progress" changing from 0 to 1).
 
-![graph_1_1](images/timing_1_1.jpg)   ![](./video/TIME_1_1.gif)
+![graph_1_1](./images/timing_1_1.jpg)   [![graph_1_1](./video/TIME_1_1.jpg)](./video/TIME_1_1.mp4)
 
 In point A the animation is not started ("Progress" = 0); in point T the animation is over ("Progress" = 1).
 
@@ -61,17 +58,17 @@ Changing the value of "Start timing" to values lower than 1 has the effect to co
 
 Changing the value of "End timing" to values lower than 1 has the effect to compress point P,Q,R,S closer to point T, so that each letter ends its animation later. When "End timing" is 0, points P to T collapse in a single point, so that all letters finish their animation at the end.
 
-![graph_0_1](./images/timing_0_1.jpg)   ![graph_0_1](./video/TIME_0_1.gif)
+![graph_0_1](./images/timing_0_1.jpg)   [![graph_0_1](./video/TIME_0_1.jpg)](./video/TIME_0_1.mp4)
 
-![graph_1_0](./images/timing_1_0.jpg)   ![graph_1_0](./video/TIME_1_0.gif)
+![graph_1_0](./images/timing_1_0.jpg)   [![graph_1_0](./video/TIME_1_0.jpg)](./video/TIME_1_0.mp4)
 
-![graph_05_05](./images/timing_05_05.jpg)   ![graph_05_05](./video/TIME_05_05.gif)
+![graph_05_05](./images/timing_05_05.jpg)   [![graph_05_05](./video/TIME_05_05.jpg)](./video/TIME_05_05.mp4)
 
 There is also the trivial case when both "Start timing" and "End Timing" are zero: in this case all letters start at point A and finish at point T, so that the whole text moves as it would with the Transform node.
 
-![graph_05_05](./video/TIME_0_0.gif)
+[![graph_1_0](./video/TIME_1_0.jpg)](./video/TIME_1_0.mp4)
 
-This may still be useful to move the whole text along a specific curve (see below), that may be hard to create manually.
+This is more useful for rotation or stretching.
 
 ### Curve
 
@@ -79,20 +76,20 @@ This is the shape of the curve used to animate a value. Below are the plots of s
 When Progress is 0, the curve has always a value of 1, meaning that the feature being animated is at the highest value (equal to input "Value").
 When progress is 1, the curve has always a value of 0, meaning that the animation is complete (each letter is in the definitive state).
 
-Some curve can be modified by "Curve Modifier 1" and "Curve Modifier 2" (see below). 
+Some curve can be modified by "Curve Modifier 1" and "Curve Modifier 2" (see below).
 
 
 Supported curves are:
 
    |                      |      |    |
    |:-------------------- |:----:|:---|
-   | Step                 |  ![step_chart](./images/chart_step.jpg)    | ![curve_ease_back](./video/CURVE_step.gif) |
-   | Linear               |  ![linear_chart](./images/chart_linear.jpg)  | ![curve_ease_back](./video/CURVE_linear.gif) |
-   | Ease Out Sine        |  ![sine_chart](./images/chart_sine.jpg)    | ![curve_ease_back](./video/CURVE_sine.gif) |
-   | Ease Out Quad        |  ![quad_chart](./images/chart_quad.jpg)    | ![curve_ease_back](./video/CURVE_quad.gif) |
-   | Ease Out Back        |  ![back_chart](./images/chart_back.jpg)    | ![curve_ease_back](./video/CURVE_back.gif) |
-   | Ease Out Elastic     |  ![elastic_chart](./images/chart_elastic.jpg) | ![curve_ease_back](./video/CURVE_elastic.gif) |
-   | Ease Out Bounce      |  ![bounce_chart](./images/chart_bounce.jpg)  | ![curve_ease_back](./video/CURVE_bounce.gif) |
+   | Step                 |  ![step_chart](./images/chart_step.jpg)    | [![curve_step_chart](./video/CURVE_step.jpg)](./video/CURVE_step.mp4) |
+   | Linear               |  ![linear_chart](./images/chart_linear.jpg)  | [![curve_linear_chart](./video/CURVE_linear.jpg)](./video/CURVE_linear.mp4) |
+   | Ease Out Sine        |  ![sine_chart](./images/chart_sine.jpg)    | [![curve_sine_chart](./video/CURVE_sine.jpg)](./video/CURVE_sine.mp4) |
+   | Ease Out Quad        |  ![quad_chart](./images/chart_quad.jpg)    | [![curve_quad_chart](./video/CURVE_quad.jpg)](./video/CURVE_quad.mp4) |
+   | Ease Out Back        |  ![back_chart](./images/chart_back.jpg)    | [![curve_back_chart](./video/CURVE_back.jpg)](./video/CURVE_back.mp4) |
+   | Ease Out Elastic     |  ![elastic_chart](./images/chart_elastic.jpg) | [![curve_elastic_chart](./video/CURVE_elastic.jpg)](./video/CURVE_elastic.mp4) |
+   | Ease Out Bounce      |  ![bounce_chart](./images/chart_bounce.jpg)  | [![curve_bounce_chart](./video/CURVE_bounce.jpg)](./video/CURVE_bounce.mp4) |
 
 (All samples have Start Timing and End Timing set to 0.5)
 
@@ -141,10 +138,10 @@ The fonts I have used in these examples are the following:
 
    |                      |      |
    |:-------------------- |:----:|
-   |  [sample1](./nodes/sample1.xml) | ![curve_ease_back](./video/sample1.gif)  |
-   |  [sample2](./nodes/sample2.xml) | ![curve_ease_back](./video/sample2.gif)  |
-   |  [sample3](./nodes/sample3.xml) | ![curve_ease_back](./video/sample3.gif)  |
-   |  [sample4](./nodes/sample4.xml) | ![curve_ease_back](./video/sample4.gif)  |
-   |  [sample5](./nodes/sample5.xml) | ![curve_ease_back](./video/sample5.gif)  |
-   |  [sample6](./nodes/sample6.xml) | ![curve_ease_back](./video/sample6.gif)  |
-   |  [sample7](./nodes/sample7.xml) | ![curve_ease_back](./video/sample7.gif)  |
+   |  [sample1](./nodes/sample1.xml) | [![curve_ease_back]((./video/sample1.jpg)](./video/sample1.mp4)  |
+   |  [sample2](./nodes/sample2.xml) | [![curve_ease_back]((./video/sample2.jpg)](./video/sample2.mp4)  |
+   |  [sample3](./nodes/sample3.xml) | [![curve_ease_back]((./video/sample3.jpg)](./video/sample3.mp4)  |
+   |  [sample4](./nodes/sample4.xml) | [![curve_ease_back]((./video/sample4.jpg)](./video/sample4.mp4)  |
+   |  [sample5](./nodes/sample5.xml) | [![curve_ease_back]((./video/sample5.jpg)](./video/sample5.mp4)  |
+   |  [sample6](./nodes/sample6.xml) | [![curve_ease_back]((./video/sample6.jpg)](./video/sample6.mp4)  |
+   |  [sample7](./nodes/sample7.xml) | [![curve_ease_back]((./video/sample7.jpg)](./video/sample7.mp4)  |
