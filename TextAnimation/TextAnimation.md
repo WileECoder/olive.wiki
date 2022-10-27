@@ -23,8 +23,8 @@ This is the aspect of the text that is animated. Supported features are:
 
    |                      |      |    |
    |---------------------:|:----:|:---|
-   | Vertical position    |  [![feature_vert_pos](./video/FEAT_vertical_pos.jpg)](./video/FEAT_vertical_pos.mp4) | Positive means "rightward", negative means "leftward" |
-   | Horizontal position  |  [![feature_horiz_pos](./video/FEAT_horiz_pos.jpg)](./video/FEAT_horiz_pos.mp4) | Positive means "downward", negative means "upward" |
+   | Vertical position    |  [![feature_vert_pos](TextAnimation/video/FEAT_vertical_pos.jpg)](TextAnimation/video/FEAT_vertical_pos.mp4) | Positive means "rightward", negative means "leftward" |
+   | Horizontal position  |  [![feature_horiz_pos](video/FEAT_horiz_pos.jpg)](video/FEAT_horiz_pos.mp4) | Positive means "downward", negative means "upward" |
    | Rotation             |  [![feature_rotation](./video/FEAT_rotation.jpg)](./video/FEAT_rotation.mp4) | Angle in degrees. Positive means clockwise |
    | Spacing              |  [![feature_spacing](./video/FEAT_spacing.jpg)](./video/FEAT_spacing.mp4) | Space between letters. The first letter keeps its position |
    | Horizontal stretch   |  [![feature_horizital_scale](./video/FEAT_horiz_scale.jpg)](./video/FEAT_horiz_scale.mp4) | Use 0 for no stretch. Values from 0 to -1 compress, while greater than 1 expand |
