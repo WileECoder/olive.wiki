@@ -24,12 +24,12 @@ This is the aspect of the text that is animated. Supported features are:
    |                      |      |    |
    |---------------------:|:----:|:---|
    | Vertical position    |  ![feature_vert_pos](https://github.com/WileECoder/olive/wiki/TextAnimation/video/FEAT_vertical_pos.gif) | Positive means "rightward", negative means "leftward" |
-   | Horizontal position  |  [![feature_horiz_pos](video/FEAT_horiz_pos.jpg)](video/FEAT_horiz_pos.mp4) | Positive means "downward", negative means "upward" |
-   | Rotation             |  [![feature_rotation](./video/FEAT_rotation.jpg)](./video/FEAT_rotation.mp4) | Angle in degrees. Positive means clockwise |
-   | Spacing              |  [![feature_spacing](./video/FEAT_spacing.jpg)](./video/FEAT_spacing.mp4) | Space between letters. The first letter keeps its position |
-   | Horizontal stretch   |  [![feature_horizital_scale](./video/FEAT_horiz_scale.jpg)](./video/FEAT_horiz_scale.mp4) | Use 0 for no stretch. Values from 0 to -1 compress, while greater than 1 expand |
-   | Vertical stretch     |  [![feature_vertical_scale](./video/FEAT_ver_scale.jpg)](./video/FEAT_ver_scale.mp4) | Use 0 for no stretch. Values from 0 to -1 compress, while greater than 1 expand |
-   | Transparency         |  [![feature_transparency](./video/FEAT_transparency.jpg)](./video/FEAT_transparency.mp4) | Use 0 for fully opaque and 255 for full transparency |
+   | Horizontal position  |  ![feature_horiz_pos](https://github.com/WileECoder/olive/wiki/TextAnimation/video/FEAT_horiz_pos.jpg) | Positive means "downward", negative means "upward" |
+   | Rotation             |  ![feature_rotation](https://github.com/WileECoder/olive/wiki/TextAnimation/video/FEAT_rotation.jpg) | Angle in degrees. Positive means clockwise |
+   | Spacing              |  ![feature_spacing](https://github.com/WileECoder/olive/wiki/TextAnimation/video/FEAT_spacing.jpg) | Space between letters. The first letter keeps its position |
+   | Horizontal stretch   |  ![feature_horizital_scale](https://github.com/WileECoder/olive/wiki/TextAnimation/video/FEAT_horiz_scale.jpg) | Use 0 for no stretch. Values from 0 to -1 compress, while greater than 1 expand |
+   | Vertical stretch     |  ![feature_vertical_scale](https://github.com/WileECoder/olive/wiki/TextAnimation/video/FEAT_ver_scale.jpg) | Use 0 for no stretch. Values from 0 to -1 compress, while greater than 1 expand |
+   | Transparency         |  ![feature_transparency](https://github.com/WileECoder/olive/wiki/TextAnimation/video/FEAT_transparency.jpg) | Use 0 for fully opaque and 255 for full transparency |
 
 
 ### First Index
@@ -50,7 +50,7 @@ These parameters are used to change the timing of the animation. Suppose we have
 This means that each letter (including white spaces) are animated in a dedicated time slot. Each letter starts its animation when the previous one ends.
 The graph below shows how the vale changes over time, (or, more correctly, over "Progress" changing from 0 to 1).
 
-![graph_1_1](./images/timing_1_1.jpg)   [![graph_1_1](./video/TIME_1_1.jpg)](./video/TIME_1_1.mp4)
+![graph_1_1](./images/timing_1_1.jpg)   ![graph_1_1](https://github.com/WileECoder/olive/wiki/TextAnimation/video/TIME_1_1.jpg)
 
 In point A the animation is not started ("Progress" = 0); in point T the animation is over ("Progress" = 1).
 
@@ -58,15 +58,15 @@ Changing the value of "Start timing" to values lower than 1 has the effect to co
 
 Changing the value of "End timing" to values lower than 1 has the effect to compress point P,Q,R,S closer to point T, so that each letter ends its animation later. When "End timing" is 0, points P to T collapse in a single point, so that all letters finish their animation at the end.
 
-![graph_0_1](./images/timing_0_1.jpg)   [![graph_0_1](./video/TIME_0_1.jpg)](./video/TIME_0_1.mp4)
+![graph_0_1](./images/timing_0_1.jpg)   ![graph_0_1](https://github.com/WileECoder/olive/wiki/TextAnimation/video/TIME_0_1.jpg)
 
-![graph_1_0](./images/timing_1_0.jpg)   [![graph_1_0](./video/TIME_1_0.jpg)](./video/TIME_1_0.mp4)
+![graph_1_0](./images/timing_1_0.jpg)   ![graph_1_0](https://github.com/WileECoder/olive/wiki/TextAnimation/video/TIME_1_0.jpg)
 
-![graph_05_05](./images/timing_05_05.jpg)   [![graph_05_05](./video/TIME_05_05.jpg)](./video/TIME_05_05.mp4)
+![graph_05_05](./images/timing_05_05.jpg)   ![graph_05_05](https://github.com/WileECoder/olive/wiki/TextAnimation/video/TIME_05_05.jpg)
 
 There is also the trivial case when both "Start timing" and "End Timing" are zero: in this case all letters start at point A and finish at point T, so that the whole text moves as it would with the Transform node.
 
-[![graph_1_0](./video/TIME_1_0.jpg)](./video/TIME_1_0.mp4)
+![graph_1_0](./video/TIME_1_0.jpg)
 
 This is more useful for rotation or stretching.
 
@@ -83,13 +83,13 @@ Supported curves are:
 
    |                      |      |    |
    |:-------------------- |:----:|:---|
-   | Step                 |  ![step_chart](./images/chart_step.jpg)    | [![curve_step_chart](./video/CURVE_step.jpg)](./video/CURVE_step.mp4) |
-   | Linear               |  ![linear_chart](./images/chart_linear.jpg)  | [![curve_linear_chart](./video/CURVE_linear.jpg)](./video/CURVE_linear.mp4) |
-   | Ease Out Sine        |  ![sine_chart](./images/chart_sine.jpg)    | [![curve_sine_chart](./video/CURVE_sine.jpg)](./video/CURVE_sine.mp4) |
-   | Ease Out Quad        |  ![quad_chart](./images/chart_quad.jpg)    | [![curve_quad_chart](./video/CURVE_quad.jpg)](./video/CURVE_quad.mp4) |
-   | Ease Out Back        |  ![back_chart](./images/chart_back.jpg)    | [![curve_back_chart](./video/CURVE_back.jpg)](./video/CURVE_back.mp4) |
-   | Ease Out Elastic     |  ![elastic_chart](./images/chart_elastic.jpg) | [![curve_elastic_chart](./video/CURVE_elastic.jpg)](./video/CURVE_elastic.mp4) |
-   | Ease Out Bounce      |  ![bounce_chart](./images/chart_bounce.jpg)  | [![curve_bounce_chart](./video/CURVE_bounce.jpg)](./video/CURVE_bounce.mp4) |
+   | Step                 |  ![step_chart](./images/chart_step.jpg)    | ![curve_step_chart](https://github.com/WileECoder/olive/wiki/TextAnimation/video/CURVE_step.mp4) |
+   | Linear               |  ![linear_chart](./images/chart_linear.jpg)  | ![curve_linear_chart](https://github.com/WileECoder/olive/wiki/TextAnimation/video/CURVE_linear.mp4) |
+   | Ease Out Sine        |  ![sine_chart](./images/chart_sine.jpg)    | ![curve_sine_chart](https://github.com/WileECoder/olive/wiki/TextAnimation/video/CURVE_sine.mp4) |
+   | Ease Out Quad        |  ![quad_chart](./images/chart_quad.jpg)    | ![curve_quad_chart](https://github.com/WileECoder/olive/wiki/TextAnimation/video/CURVE_quad.mp4) |
+   | Ease Out Back        |  ![back_chart](./images/chart_back.jpg)    | ![curve_back_chart](https://github.com/WileECoder/olive/wiki/TextAnimation/video/CURVE_back.mp4) |
+   | Ease Out Elastic     |  ![elastic_chart](./images/chart_elastic.jpg) | ![curve_elastic_chart](https://github.com/WileECoder/olive/wiki/TextAnimation/video/CURVE_elastic.mp4) |
+   | Ease Out Bounce      |  ![bounce_chart](./images/chart_bounce.jpg)  | ![curve_bounce_chart](https://github.com/WileECoder/olive/wiki/TextAnimation/video/CURVE_bounce.mp4) |
 
 (All samples have Start Timing and End Timing set to 0.5)
 
@@ -138,10 +138,10 @@ The fonts I have used in these examples are the following:
 
    |                      |      |
    |:-------------------- |:----:|
-   |  [sample1](./nodes/sample1.xml) | [![curve_ease_back]((./video/sample1.jpg)](./video/sample1.mp4)  |
-   |  [sample2](./nodes/sample2.xml) | [![curve_ease_back]((./video/sample2.jpg)](./video/sample2.mp4)  |
-   |  [sample3](./nodes/sample3.xml) | [![curve_ease_back]((./video/sample3.jpg)](./video/sample3.mp4)  |
-   |  [sample4](./nodes/sample4.xml) | [![curve_ease_back]((./video/sample4.jpg)](./video/sample4.mp4)  |
-   |  [sample5](./nodes/sample5.xml) | [![curve_ease_back]((./video/sample5.jpg)](./video/sample5.mp4)  |
-   |  [sample6](./nodes/sample6.xml) | [![curve_ease_back]((./video/sample6.jpg)](./video/sample6.mp4)  |
-   |  [sample7](./nodes/sample7.xml) | [![curve_ease_back]((./video/sample7.jpg)](./video/sample7.mp4)  |
+   |  [sample1](./nodes/sample1.xml) | ![curve_ease_back](https://github.com/WileECoder/olive/wiki/TextAnimation/video/sample1.gif)  |
+   |  [sample2](./nodes/sample2.xml) | ![curve_ease_back](https://github.com/WileECoder/olive/wiki/TextAnimation/video/sample2.gif)  |
+   |  [sample3](./nodes/sample3.xml) | ![curve_ease_back](https://github.com/WileECoder/olive/wiki/TextAnimation/video/sample3.gif)  |
+   |  [sample4](./nodes/sample4.xml) | ![curve_ease_back](https://github.com/WileECoder/olive/wiki/TextAnimation/video/sample4.gif)  |
+   |  [sample5](./nodes/sample5.xml) | ![curve_ease_back](https://github.com/WileECoder/olive/wiki/TextAnimation/video/sample5.gif)  |
+   |  [sample6](./nodes/sample6.xml) | ![curve_ease_back](https://github.com/WileECoder/olive/wiki/TextAnimation/video/sample6.gif)  |
+   |  [sample7](./nodes/sample7.xml) | ![curve_ease_back](https://github.com/WileECoder/olive/wiki/TextAnimation/video/sample7.mp4)  |
