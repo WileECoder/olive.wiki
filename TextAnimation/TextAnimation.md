@@ -43,7 +43,7 @@ If this value is lower than "First index", nothing is animated.
 When this value is 0, the animation is applied to all characters from first to last index. If greater than 0, this is the number of characters that are skipped (animation not applied) for every character to which animation is applied.
 
 ### Value
-This is the entity of the animation, such as the size of the displacement or the angle of the rotation. Value 0 means "feature not animated": position zero means no translation, rotation zero means no rotation but also stretch zero means no stretch (while this may be not intuitive as "scale" 1 means no scale). Transparency 0 means no transparency, or fully opaque.
+This is the entity of the animation, such as the size of the displacement or the angle of the rotation. Value 0 means "feature not animated": position zero means no translation, rotation zero means no rotation but also stretch zero means no stretch (while it may be more intuitive to use 1 as if it was a scale factor). Transparency 0 means no transparency, or fully opaque.
 
 ### Start timing /  End Timing
 These parameters are used to change the timing of the animation. Suppose we have a text with 5 letters with a feature animated from 1 to 0. In the default case, when both "Start timing" and "End timing" are equal to 1.
@@ -66,7 +66,7 @@ Changing the value of "End timing" to values lower than 1 has the effect to comp
 
 There is also the trivial case when both "Start timing" and "End Timing" are zero: in this case all letters start at point A and finish at point T, so that the whole text moves as it would with the Transform node.
 
-![graph_1_0](https://github.com/WileECoder/olive/wiki/TextAnimation/video/TIME_1_0.gif)
+![graph_1_0](https://github.com/WileECoder/olive/wiki/TextAnimation/video/TIME_0_0.gif)
 
 This is more useful for rotation or stretching.
 
