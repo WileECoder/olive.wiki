@@ -5,7 +5,7 @@ This wiki shows how to use the Text-Animation node in Olive 0.2 and how to compo
 
 > NOTE: The contents of this page are applicable when [PR 1974](https://github.com/olive-editor/olive/pull/1974) is merged.
 
-The following picture show the Text-Animation node setup with default values. The output of the Text-Animation node can be plugged in a Text node to produce a default animation.
+The following picture shows the Text-Animation node setup with default values. The output of the Text-Animation node can be plugged in a Text node to produce a default animation.
 
 ![image](https://github.com/WileECoder/olive/wiki/TextAnimation/images/base_node_setup.jpg)
 
@@ -41,6 +41,10 @@ If this value is lower than "First index", nothing is animated.
 
 ### Last to First
 This is a flag. When not set (default), the character at 'First Index' starts the animation as first. When set, the character at 'First Index' starts the animation as last.
+
+In the following pictures, the one on the right has 'Left-To-Right' set as true.
+
+![last_to_first](https://github.com/WileECoder/olive/wiki/TextAnimation/video/LastToFirst.gif) 
 
 ### Stride
 When this value is 0, the animation is applied to all characters from first to last index. If greater than 0, this is the number of characters that are skipped (animation not applied) for every character to which animation is applied.
