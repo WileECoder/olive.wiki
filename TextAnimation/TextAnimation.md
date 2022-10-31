@@ -69,7 +69,7 @@ Changing the value of "End timing" to values lower than 1 has the effect to comp
 
 There is also the trivial case when both "Start timing" and "End Timing" are zero: in this case all letters start at point A and finish at point T, so that the whole text moves as it would with the Transform node.
 
-![graph_1_0](https://github.com/WileECoder/olive/wiki/TextAnimation/video/TIME_0_0.gif)
+![graph_0_0](https://github.com/WileECoder/olive/wiki/TextAnimation/video/TIME_0_0.gif)
 
 This is more useful for rotation or stretching.
 
