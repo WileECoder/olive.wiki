@@ -9,7 +9,7 @@ The following picture show the Text-Animation node setup with default values. Th
 
 ![image](https://github.com/WileECoder/olive/wiki/TextAnimation/images/base_node_setup.jpg)
 
-The setup in picture above will produce a default animation.
+In order to let this setup produce the default animation, all we have to do is keyframe the "Progress" input from 0 to 1 over the desired time span.
 
 With default values, the vertical offset of each letter is animated from 250 pixels to 0, with a timing overlap (more on this later).
 Each animator node animates one aspect (position, rotation, scale, ...) of a part of the text that is plugs into. Each letter is animated from with its own timing from the start value to zero.
@@ -38,6 +38,9 @@ This is the index of the first character that the animation is applied to. Use 0
 ### Last Index
 This is the index of the last character that the animation is applied to. Special value -1 indicated the end of the text.
 If this value is lower than "First index", nothing is animated.
+
+### Last to First
+This is a flag. When not set (default), the character at 'First Index' starts the animation as first. When set, the character at 'First Index' starts the animation as last.
 
 ### Stride
 When this value is 0, the animation is applied to all characters from first to last index. If greater than 0, this is the number of characters that are skipped (animation not applied) for every character to which animation is applied.
