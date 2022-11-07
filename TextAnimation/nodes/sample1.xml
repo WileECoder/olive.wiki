@@ -5,7 +5,7 @@
         <uuid>{b892d9e6-b39b-4d9d-b051-6c8bca788bbd}</uuid>
         <nodes>
             <node id="org.olivevideoeditor.Olive.textanimation">
-                <ptr>140693934895424</ptr>
+                <ptr>140492474104624</ptr>
                 <label>even</label>
                 <color>-1</color>
                 <input id="enabled_in">
@@ -195,7 +195,7 @@
                 <links/>
                 <connections>
                     <connection input="composite_in" element="-1">
-                        <output>140693934962128</output>
+                        <output>140492474153888</output>
                     </connection>
                 </connections>
                 <hints/>
@@ -208,7 +208,7 @@
                 <custom/>
             </node>
             <node id="org.olivevideoeditor.Olive.textanimation">
-                <ptr>140693934962128</ptr>
+                <ptr>140492474153888</ptr>
                 <label>odd</label>
                 <color>-1</color>
                 <input id="enabled_in">
@@ -398,7 +398,7 @@
                 <links/>
                 <connections>
                     <connection input="composite_in" element="-1">
-                        <output>140693935022368</output>
+                        <output>140492474212160</output>
                     </connection>
                 </connections>
                 <hints/>
@@ -411,7 +411,7 @@
                 <custom/>
             </node>
             <node id="org.olivevideoeditor.Olive.mask">
-                <ptr>140693935083392</ptr>
+                <ptr>140492474273216</ptr>
                 <label></label>
                 <color>-1</color>
                 <input id="enabled_in">
@@ -604,7 +604,7 @@
                 <links/>
                 <connections>
                     <connection input="base_in" element="-1">
-                        <output>140693934914800</output>
+                        <output>140492474064592</output>
                     </connection>
                 </connections>
                 <hints/>
@@ -617,7 +617,7 @@
                 <custom/>
             </node>
             <node id="org.olivevideoeditor.Olive.text3">
-                <ptr>140693934914800</ptr>
+                <ptr>140492474064592</ptr>
                 <label></label>
                 <color>-1</color>
                 <input id="enabled_in">
@@ -731,7 +731,7 @@
                 <links/>
                 <connections>
                     <connection input="animators_in" element="-1">
-                        <output>140693934895424</output>
+                        <output>140492474104624</output>
                     </connection>
                 </connections>
                 <hints/>
@@ -744,7 +744,7 @@
                 <custom/>
             </node>
             <node id="org.olivevideoeditor.Olive.textanimation">
-                <ptr>140693935022368</ptr>
+                <ptr>140492474212160</ptr>
                 <label>rotation</label>
                 <color>-1</color>
                 <input id="enabled_in">
@@ -943,36 +943,36 @@
         </nodes>
         <positions/>
         <properties>
-            <node ptr="140693935083392">
-                <expanded>0</expanded>
-                <x>-0.248521</x>
-                <y>-0.826667</y>
-            </node>
-            <node ptr="140693934914800">
-                <expanded>0</expanded>
-                <x>-1.02959</x>
-                <y>-1.28</y>
-            </node>
-            <node ptr="140693934895424">
+            <node ptr="140492474104624">
                 <expanded>0</expanded>
                 <x>-2.00789</x>
                 <y>0.586657</y>
             </node>
-            <node ptr="140693935022368">
+            <node ptr="140492474153888">
+                <expanded>0</expanded>
+                <x>-2.04339</x>
+                <y>-0.373343</y>
+            </node>
+            <node ptr="140492474064592">
+                <expanded>0</expanded>
+                <x>-1.02959</x>
+                <y>-1.28</y>
+            </node>
+            <node ptr="140492474212160">
                 <expanded>0</expanded>
                 <x>-2.15385</x>
                 <y>-1.46668</y>
             </node>
-            <node ptr="140693934962128">
+            <node ptr="140492474273216">
                 <expanded>0</expanded>
-                <x>-2.04339</x>
-                <y>-0.373343</y>
+                <x>-0.248521</x>
+                <y>-0.826667</y>
             </node>
         </properties>
         <layout>
             <folders/>
             <timeline>
-                <sequence>140693934801456</sequence>
+                <sequence>140492473991584</sequence>
                 <state>AAAA/wAAAAEAAAADAAAAtAAAAL4AAAAAAf////8BAAAAAgA=</state>
             </timeline>
             <state>AAAA/wAAAAD9AAAAAgAAAAIAAAc4AAACfPwBAAAABfwAAAAAAAAEMgAAAM4A////+gAAAAEBAAAAA/sAAAAkAEYAbwBvAHQAYQBnAGUAVgBpAGUAdwBlAHIAUABhAG4AZQBsAQAAAAD/////AAAAzgD////7AAAAFABQAGEAcgBhAG0AUABhAG4AZQBsAQAAAAD/////AAAAqAD////7AAAAEgBOAG8AZABlAFAAYQBuAGUAbAEAAAAA/////wAAAFAA////+wAAABQAUwBjAG8AcABlAFAAYQBuAGUAbAIAAAJoAAABXwAAAmgAAAFf+wAAABoATQB1AGwAdABpAEMAYQBtAFAAYQBuAGUAbAIAAAJoAAABXwAAAmgAAAFf/AAABDgAAAMAAAABgAD////6AAAAAQIAAAAC+wAAABQAQwB1AHIAdgBlAFAAYQBuAGUAbAEAAAAA/////wAAALYA////+wAAACYAUwBlAHEAdQBlAG4AYwBlAFYAaQBlAHcAZQByAFAAYQBuAGUAbAEAAAAWAAACfAAAAHwA////+wAAACIAUABpAHgAZQBsAFMAYQBtAHAAbABlAHIAUABhAG4AZQBsAgAAAmgAAAFfAAACaAAAAV8AAAADAAAHOAAAATz8AQAAAAX7AAAAGABQAHIAbwBqAGUAYwB0AFAAYQBuAGUAbAEAAAAAAAABVAAAAO0A////+wAAABIAVABvAG8AbABQAGEAbgBlAGwBAAABWgAAAEkAAABJAP////sAAAAaAFQAaQBtAGUAbABpAG4AZQBQAGEAbgBlAGwBAAABqQAABU8AAADXAP////sAAAAgAFQAYQBzAGsATQBhAG4AYQBnAGUAcgBQAGEAbgBlAGwCAAACaAAAAV8AAAJoAAABX/sAAAAYAEEAdQBkAGkAbwBNAG8AbgBpAHQAbwByAQAABv4AAAA6AAAAOgD///8AAAc4AAAAAAAAAAQAAAAEAAAACAAAAAj8AAAAAA==</state>

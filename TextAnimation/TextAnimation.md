@@ -9,7 +9,7 @@ The following picture shows the Text-Animation node setup with default values. T
 
 ![image](https://github.com/WileECoder/olive/wiki/TextAnimation/images/base_node_setup.jpg)
 
-In order to let this setup produce the default animation, all we have to do is keyframe the "Progress" input from 0 to 1 over the desired time span.
+In order to let this setup produce the default animation, all we have to do is key-frame the "Progress" input from 0 to 1 over the desired time span.
 
 With default values, the vertical offset of each letter is animated from 250 pixels to 0, with a timing overlap (more on this later).
 Each animator node animates one aspect (position, rotation, scale, ...) of a part of the text that is plugs into. Each letter is animated from with its own timing from the start value to zero.
@@ -23,11 +23,11 @@ This is the aspect of the text that is animated. Supported features are:
 
    |                      |      |    |
    |---------------------:|:----:|:---|
-   | Vertical position    |  ![feature_vert_pos](https://github.com/WileECoder/olive/wiki/TextAnimation/video/FEAT_vertical_pos.gif) | Positive means "rightward", negative means "leftward" |
-   | Horizontal position  |  ![feature_horiz_pos](https://github.com/WileECoder/olive/wiki/TextAnimation/video/FEAT_horiz_pos.gif) | Positive means "downward", negative means "upward" |
+   | Vertical position    |  ![feature_vertical_position](https://github.com/WileECoder/olive/wiki/TextAnimation/video/FEAT_vertical_pos.gif) | Positive means "rightward", negative means "leftward" |
+   | Horizontal position  |  ![feature_horizontal_position](https://github.com/WileECoder/olive/wiki/TextAnimation/video/FEAT_horiz_pos.gif) | Positive means "downward", negative means "upward" |
    | Rotation             |  ![feature_rotation](https://github.com/WileECoder/olive/wiki/TextAnimation/video/FEAT_rotation.gif) | Angle in degrees. Positive means clockwise |
-   | Spacing              |  ![feature_spacing](https://github.com/WileECoder/olive/wiki/TextAnimation/video/FEAT_spacing.gif) | Space between letters. The first letter keeps its position |
-   | Horizontal stretch   |  ![feature_horizital_scale](https://github.com/WileECoder/olive/wiki/TextAnimation/video/FEAT_horiz_scale.gif) | Use 0 for no stretch. Values from 0 to -1 compress, while greater than 1 expand |
+   | Spacing              |  ![feature_spacing](https://github.com/WileECoder/olive/wiki/TextAnimation/video/FEAT_spacing.gif) | Space between letters. This is similar to 'horizontal position' but, changing this value, the first character of each line keeps its position and the distance between adjacent characters grows within the line.  |
+   | Horizontal stretch   |  ![feature_horizontal_scale](https://github.com/WileECoder/olive/wiki/TextAnimation/video/FEAT_horiz_scale.gif) | Use 0 for no stretch. Values from 0 to -1 compress, while greater than 1 expand |
    | Vertical stretch     |  ![feature_vertical_scale](https://github.com/WileECoder/olive/wiki/TextAnimation/video/FEAT_ver_scale.gif) | Use 0 for no stretch. Values from 0 to -1 compress, while greater than 1 expand |
    | Transparency         |  ![feature_transparency](https://github.com/WileECoder/olive/wiki/TextAnimation/video/FEAT_transparency.gif) | Use 0 for fully opaque and 255 for full transparency |
 
